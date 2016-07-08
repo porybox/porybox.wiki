@@ -23,6 +23,10 @@ Here is a list of features we plan on working on:
 - Support for generation 7 when S&M are released
 - Search
 
-## Contributing to Porybox
+## Code contributions
 
 We gladly accept contributions to the project. Be sure to review the [guidelines](https://github.com/porygonco/porybox/blob/master/CONTRIBUTING.md) first.
+
+## Supporting Porybox
+
+If you want to help us support the costs associated to hosting and running Porybox, you can [donate on PayPal](https://www.porybox.com/about).
