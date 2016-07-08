@@ -1,3 +1,21 @@
-Welcome to the porybox wiki!
+Welcome to the Porybox wiki!
 
-Discussions of things so that we don't keep vague tickets open.
+## Reporting bugs
+
+If you encounter an issue with Porybox, please go the [Issues tab](https://github.com/porygonco/porybox/issues) first. Run a search to see if the issue has not been submitted before, then open a new ticket.
+
+Please list:
+
+* The exact problem you are encountering
+* Your web browser and operating system
+* If your issue requires us to look at a pk6 file, you can attach it to the ticket.
+
+Please note that tickets are public and anyone would be able to download the file.
+
+## Suggesting features
+
+In a similar fashion, you can suggest new features through the go the [Issues tab](https://github.com/porygonco/porybox/issues). Make sure a similar ticket is not already open.
+
+## Contributing to Porybox
+
+We gladly accept contributions to the project. Be sure to review the [guidelines](https://github.com/porygonco/porybox/blob/master/CONTRIBUTING.md) first.
