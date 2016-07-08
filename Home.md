@@ -16,6 +16,13 @@ Please note that tickets are public and anyone would be able to download the fil
 
 In a similar fashion, you can suggest new features through the go the [Issues tab](https://github.com/porygonco/porybox/issues). Make sure a similar ticket is not already open.
 
+Here is a list of features we plan on working on:
+
+- Legality analysis
+- Support for Pokémon files in pre-gen 6 format
+- Support for generation 7 when S&M are released
+- Search
+
 ## Contributing to Porybox
 
 We gladly accept contributions to the project. Be sure to review the [guidelines](https://github.com/porygonco/porybox/blob/master/CONTRIBUTING.md) first.
