@@ -39,3 +39,15 @@
 * TID
 * SID
 * OT
+
+### Eggs
+
+### Contest stats
+
+### Memories
+
+### Ribbons
+
+### Past-gen specifics
+
+### Suspicious attributes
