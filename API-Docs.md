@@ -103,7 +103,7 @@
     "owner": "porybox_api_tester",
     "createdAt": "2016-07-07T03:39:11.663Z",
     "updatedAt": "2016-07-07T03:39:11.663Z"
-  }
+  },
   {
     "id": "b1ab1ab1ab1ab1ab1ab1ab1ab1ab1ab1",
     "name": "Another box",
