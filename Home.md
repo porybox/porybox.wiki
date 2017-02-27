@@ -2,7 +2,7 @@ Welcome to the Porybox wiki!
 
 ## Reporting bugs
 
-If you encounter an issue with Porybox, please go the [Issues tab](https://github.com/porygonco/porybox/issues) first. Run a search to see if the issue has not been submitted before, then open a new ticket.
+If you encounter an issue with Porybox, please go the [Issues tab](https://github.com/porybox/porybox/issues) first. Run a search to see if the issue has not been submitted before, then open a new ticket.
 
 Please list:
 
@@ -20,7 +20,7 @@ A security issue is a bug that could be used to compromise the server or the int
 
 ## Suggesting features
 
-In a similar fashion, you can suggest new features through the go the [Issues tab](https://github.com/porygonco/porybox/issues). Make sure a similar ticket is not already open.
+Like reporting bugs, you can suggest new features through the [Issues tab](https://github.com/porygonco/porybox/issues). Make sure a similar ticket is not already open.
 
 Here is a list of features we plan on working on:
 
@@ -31,7 +31,7 @@ Here is a list of features we plan on working on:
 
 ## Code contributions
 
-We gladly accept contributions to the project. Be sure to review the [guidelines](https://github.com/porygonco/porybox/blob/master/CONTRIBUTING.md) first.
+We gladly accept contributions to the project. Be sure to review the [guidelines](https://github.com/porybox/porybox/blob/master/CONTRIBUTING.md) first.
 
 ## Supporting Porybox
 
